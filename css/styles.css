@@ -80,7 +80,7 @@ body {
 #featured-projects .card-img-top,
 #featured-projects .project-image-placeholder {
     width: 100%;
-    height: 290px;
+    height: 350px;
 }
 #featured-projects .card-img-top {
     object-fit: cover;
