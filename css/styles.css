@@ -1,0 +1,322 @@
+/* CHILL FACTOR CUSTOMS - BRAND STYLES */
+
+/* Header */
+header 
+    .navbar.bg-body-tertiary {
+        background-color: #24547a !important;
+    }
+.header-logo {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Main Headings */
+h1 {
+    color: #071426;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+h2 {
+    color: #24547a;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+h3 {
+    color: #24547a;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+body {
+    margin: 0;
+    background-color: #f1f5f9;
+    color: #071426;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navigation */
+
+.navbar-brand {
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+    color: #f1f5f9;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #69c8ff;
+}
+
+.navbar-toggler {
+    border-color: #69c8ff;
+}
+
+/* Mobile Navigation Button */
+
+.navbar-toggler {
+    background-color: #24547a;
+    border: 1px solid #69c8ff;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* Footer */
+.site-footer {
+    padding: 2rem 0;
+    background-color: #24547a;
+    color: #FFFFFF;
+    text-align: center;
+}
+/* HOMEPAGE FEATURED PROJECT IMAGES */
+#featured-projects .card-img-top,
+#featured-projects .project-image-placeholder {
+    width: 100%;
+    height: 290px;
+}
+#featured-projects .card-img-top {
+    object-fit: cover;
+}
+#featured-projects .project-image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Projects page */
+
+.card {
+    border: 3px solid #24547a;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-img-top {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.project-full-image {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.card-body {
+    padding: 16px;
+    background-color: #f1f5f9;
+}
+
+.card-title {
+    color: #071426;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.card-text {
+    color: #475569;
+    line-height: 1.4;
+}
+
+.card-body p:last-child {
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+/* HOMEPAGE CARDS- BRANDS, APPAREL, TROPHIES */
+.project-image-placeholder {
+    width: 100%;
+    aspect-ratio: 4/3;
+    background-color: #071426;
+    color: #69c8ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    border-bottom: 3px solid #24547a;
+}
+#featured-projected .card-img-top{
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+}
+
+/* MEET THE DESIGNER  */
+#meet-the-designer p {
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+#meet-the-designer h3 {
+    margin-bottom: 4px;
+}
+
+/* HOMEPAGE CALL TO ACTION BANNER */
+.idea-banner {
+     background-color: #475569;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.idea-banner h2 {
+    color: #FFFFFF;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.idea-banner p {
+    color: #FFFFFF;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.idea-button {
+    display: inline-block;
+    background-color: #69c8ff;
+    color: #071426;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: none;
+}
+
+.idea-button:hover {
+    background-color: #24547a;
+    color:#FFFFFF
+}
+
+/* ABOUT PAGE */
+.about-logo {
+    width: 200px;
+    max-width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.about-tagline {
+    color: #475569;
+    font-weight: 600;
+    font-style: italic;
+    letter-spacing: 1px;
+    margin-top: -20px;
+    margin-bottom: 0;
+}
+.designer-about-photo {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+/* ABOUT PAGE HIGHLIGHT SECTION */
+.about-highlight {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}   
+.about-highlight h2 {
+    color:#071426;
+    margin-bottom: 15px;
+}
+.about-highlight p {
+    color: #475569;
+    line-height: 1.6;
+}
+
+.about-style {
+    padding: 20px 0;
+    border-bottom: 3px solid #69c8ff;
+}
+.about-style h2 {
+    color: #24547a;
+    margin-bottom: 15px;
+}
+.about-style p {
+    color:#475569;
+    line-height: 1.6;
+}
+
+/* ABOUT PAGE SKILLS CARDS */
+.skills-section {
+    padding: 30px 0;
+}
+.skills-section h2 {
+    color: #071426;
+    margin-bottom: 15px;
+}
+.skills-section p {
+    color: #475569;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+.skills-card {
+    background-color: #FFFFFF;
+    border: 1px solid #69c8ff;
+    border-top: 4px solid #69c8ff;
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+}
+.skills-card h3 {
+    color:#24547a;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+.skills-card ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+.skills-card li {
+    color: #475569;
+    line-height: 1.8;
+}
+
+/* CONTACT PAGE */
+.contact-section {
+    background-color: #FFFFFF;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+.contact-section h2,
+.contact-section h3 {
+    color:#071426;
+    font-weight: 700;
+}
+.contact-section p {
+    color:#475569;
+    line-height: 1.6;
+}
+
+.contact-section a {
+    color: #24547a;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-section a:hover {
+    color: #69c8ff;
+}
+
+/* MOBILE HEADING ADJUSTMENTS */
+@media (max-width: 576px) {
+    h1 {
+        font-size: 32px;
+    }
+    h2 {
+        font-size: 26px;
+    }
+    h3 {
+        font-size: 24px;
+    }
+}
